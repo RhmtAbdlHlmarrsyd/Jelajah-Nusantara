@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Destinasi Wisata</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+
+<!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand">Jelajah Nusantara</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-warning" href="destinasi.html">Destinasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kuliner.html">Kuliner</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Banner -->
+    <section id="home">
+      <div class="banner container-fluid d-flex align-items-center banner-txt">
+        <div class="container">
+          <h2 class="text-center display-5 mb-1">
+            Jelajahi Keindahan Nusantara
+          </h2>
+          <h3 class="text-center display-7 mb-3">Menjelajahi keindahan Indonesia, dari Sabang sampai Merauke.</h3>
+        </div>
+      </div>
+    </section>
+<!-- Banner tutup -->
+
+
+<section id="destinasi" class="container-fluid py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Destinasi Wisata</h2>
+        
+<ul class="nav nav-tabs justify-content-center mb-4" id="kategoriWisata" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active text-dark" id="semua-tab" data-bs-toggle="tab" data-bs-target="#semua" type="button" role="tab">Semua</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link text-dark" id="pantai-tab" data-bs-toggle="tab" data-bs-target="#pantai" type="button" role="tab">Pantai</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link text-dark" id="gunung-tab" data-bs-toggle="tab" data-bs-target="#gunung" type="button" role="tab">Gunung</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link text-dark" id="budaya-alam-tab" data-bs-toggle="tab" data-bs-target="#budaya-alam" type="button" role="tab">Budaya & Alam</button>
+          </li>
+        </ul>
+
+<div class="tab-content" id="kategoriWisataContent">
+          
+          <div class="tab-pane fade show active" id="semua" role="tabpanel">
+            <div class="row justify-content-center">
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://thumb.viva.co.id/media/frontend/thumbs3/2023/04/10/643395e1b3b9b-pantai-kuta-bali_1265_711.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pantai Kuta Bali</h5>
+                    <p class="text-muted flex-grow-1">Pantai ikonik di Bali yang terkenal dengan garis pantai berpasir putih yang luas, ombak besar untuk berselancar, dan pemandangan matahari terbenam yang memukau.</p>
+                    <a href="detail/detail1.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://cdn0-production-images-kly.akamaized.net/9HflpvxMehufln-wsgXHahEICUI=/1280x720/smart/filters:quality(75):strip_icc()/kly-media-production/medias/4617523/original/097504100_1697774970-gunung-bromo-volcano-indonesia-108224973-5a7ebe0d6bf0690037337d61.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gunung Bromo</h5>
+                    <p class="text-muted flex-grow-1">Gunung berapi aktif di Jawa Timur yang menyajikan pemandangan lautan pasir yang luas, kawah yang megah, serta momen matahari terbit yang magis dari penanjakan.</p>
+                    <a href="detail/detail2.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://rajaampatecotour.com/wp-content/uploads/2017/09/Piaynemo-View_web.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Raja Ampat</h5>
+                    <p class="text-muted flex-grow-1">Surga bawah laut di Papua Barat yang mendunia, terkenal dengan gugusan pulau karang eksotis dan kekayaan biota laut terkaya di planet bumi.</p>
+                    <a href="detail/detail3.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://awsimages.detik.net.id/community/media/visual/2025/12/09/suasana-gunung-rinjani-lombok-nusa-tenggara-barat-1765291048126_169.jpeg?w=600&q=90" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gunung Rinjani</h5>
+                    <p class="text-muted flex-grow-1">Gunung berapi tertinggi kedua di Indonesia yang terletak di Lombok, menawarkan jalur pendakian menantang dan keindahan Danau Segara Anak yang memikat.</p>
+                    <a href="detail/detail4.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://haikalteng.id/files/berita/07022023083110_0.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Candi Borobudur</h5>
+                    <p class="text-muted flex-grow-1">Monumen Buddha terbesar di dunia yang terletak di Magelang, kaya akan nilai sejarah, seni relief yang megah, serta arsitektur stupa yang mengagumkan.</p>
+                    <a href="detail/detail5.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_60/Mobile/City/rv76yqukp2hey0fckh99.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Labuan Bajo</h5>
+                    <p class="text-muted flex-grow-1">Gerbang utama menuju Taman Nasional Komodo di NTT, menawarkan petualangan menyaksikan kadal raksasa purba serta keindahan bukit Pulau Padar.</p>
+                    <a href="detail/detail6.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://cdn0-production-images-kly.akamaized.net/Fwc_k45-Zd_5YYCypUjKZ-vduA0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4660815/original/053199400_1700750809-Gunung_Arjuno.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gunung Arjuno</h5>
+                    <p class="text-muted flex-grow-1">Destinasi pendakian populer di Jawa Timur yang menyuguhkan pemandangan sabana luas, hutan asri, serta udara pegunungan yang sangat sejuk.</p>
+                    <a href="detail/detail7.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/e7/9d/7f/melawai-beach-one-of.jpg?w=900&h=500&s=1" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pantai Melawai</h5>
+                    <p class="text-muted flex-grow-1">Pantai populer di Balikpapan yang menjadi tempat berkumpul favorit warga untuk menikmati kuliner pinggir laut ditemani pemandangan senja yang menawan.</p>
+                    <a href="detail/detail8.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://asset.kompas.com/crops/kfFDKId5u7E0JEVBq7wPGZE8P4c=/138x0:1488x900/1200x800/data/photo/2021/02/18/602e1a33cc265.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pantai Remen</h5>
+                    <p class="text-muted flex-grow-1">Destinasi wisata pantai unik di Tuban yang terkenal memiliki pasir putih bersih dan dikelilingi oleh jajaran pohon cemara laut yang teduh.</p>
+                    <a href="detail/detail9.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pantai" role="tabpanel">
+            <div class="row justify-content-center">
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://thumb.viva.co.id/media/frontend/thumbs3/2023/04/10/643395e1b3b9b-pantai-kuta-bali_1265_711.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pantai Kuta Bali</h5>
+                    <p class="text-muted flex-grow-1">Pantai ikonik di Bali yang terkenal dengan garis pantai berpasir putih yang luas, ombak besar untuk berselancar, dan pemandangan matahari terbenam yang memukau.</p>
+                    <a href="detail/detail1.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/e7/9d/7f/melawai-beach-one-of.jpg?w=900&h=500&s=1" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pantai Melawai</h5>
+                    <p class="text-muted flex-grow-1">Pantai populer di Balikpapan yang menjadi tempat berkumpul favorit warga untuk menikmati kuliner pinggir laut ditemani pemandangan senja yang menawan.</p>
+                    <a href="detail/detail8.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://asset.kompas.com/crops/kfFDKId5u7E0JEVBq7wPGZE8P4c=/138x0:1488x900/1200x800/data/photo/2021/02/18/602e1a33cc265.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Pantai Remen</h5>
+                    <p class="text-muted flex-grow-1">Destinasi wisata pantai unik di Tuban yang terkenal memiliki pasir putih bersih dan dikelilingi oleh jajaran pohon cemara laut yang teduh.</p>
+                    <a href="detail/detail9.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="gunung" role="tabpanel">
+            <div class="row justify-content-center">
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://cdn0-production-images-kly.akamaized.net/9HflpvxMehufln-wsgXHahEICUI=/1280x720/smart/filters:quality(75):strip_icc()/kly-media-production/medias/4617523/original/097504100_1697774970-gunung-bromo-volcano-indonesia-108224973-5a7ebe0d6bf0690037337d61.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gunung Bromo</h5>
+                    <p class="text-muted flex-grow-1">Gunung berapi aktif di Jawa Timur yang menyajikan pemandangan lautan pasir yang luas, kawah yang megah, serta momen matahari terbit yang magis dari penanjakan.</p>
+                    <a href="detail/detail2.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://awsimages.detik.net.id/community/media/visual/2025/12/09/suasana-gunung-rinjani-lombok-nusa-tenggara-barat-1765291048126_169.jpeg?w=600&q=90" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gunung Rinjani</h5>
+                    <p class="text-muted flex-grow-1">Gunung berapi tertinggi kedua di Indonesia yang terletak di Lombok, menawarkan jalur pendakian menantang dan keindahan Danau Segara Anak yang memikat.</p>
+                    <a href="detail/detail4.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://cdn0-production-images-kly.akamaized.net/Fwc_k45-Zd_5YYCypUjKZ-vduA0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4660815/original/053199400_1700750809-Gunung_Arjuno.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gunung Arjuno</h5>
+                    <p class="text-muted flex-grow-1">Destinasi pendakian populer di Jawa Timur yang menyuguhkan pemandangan sabana luas, hutan asri, serta udara pegunungan yang sangat sejuk.</p>
+                    <a href="detail/detail7.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="budaya-alam" role="tabpanel">
+            <div class="row justify-content-center">
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://rajaampatecotour.com/wp-content/uploads/2017/09/Piaynemo-View_web.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title mb-3">Raja Ampat</h5>
+                    <p class="text-muted flex-grow-1">Surga bawah laut di Papua Barat yang mendunia, terkenal dengan gugusan pulau karang eksotis dan kekayaan biota laut terkaya di planet bumi.</p>
+                    <a href="detail/detail3.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://haikalteng.id/files/berita/07022023083110_0.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Candi Borobudur</h5>
+                    <p class="text-muted flex-grow-1">Monumen Buddha terbesar di dunia yang terletak di Magelang, kaya akan nilai sejarah, seni relief yang megah, serta arsitektur stupa yang mengagumkan.</p>
+                    <a href="detail/detail5.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                  <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_60/Mobile/City/rv76yqukp2hey0fckh99.jpg" class="card-img-top" />
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title mb-3">Labuan Bajo</h5>
+                    <p class="text-muted flex-grow-1">Gerbang utama menuju Taman Nasional Komodo di NTT, menawarkan petualangan menyaksikan kadal raksasa purba serta keindahan bukit Pulau Padar.</p>
+                    <a href="detail/detail6.html" class="btn btn-warning mt-auto">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+  </body>
+
+ <!-- FOOTER -->
+<footer class="footer-container">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2>Jelajah Nusantara</h2>
+            <p>Menjelajahi keindahan Indonesia, dari Sabang sampai Merauke.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Navigasi</h3>
+            <ul>
+                <li><a href="index.html">Beranda</a></li> 
+                <li><a href="destinasi.html">Destinasi</a></li>
+                <li><a href="kuliner.html">Kuliner</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Kontak Kami</h3>
+            <p>Email: jelajahnusantara@email.com</p>
+            <p>Instagram: @jelajahnusantara</p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Jelajah Nusantara — Explore Indonesia</p>
+    </div>
+</footer>
