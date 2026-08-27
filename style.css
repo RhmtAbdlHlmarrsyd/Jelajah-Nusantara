@@ -218,3 +218,16 @@
         transform: translateY(-5px);
         box-shadow: 0 10px 20px rgba(0,0,0,0.1);
       }
+/* Mengubah warna dasar menjadi merah */
+.btn-warning {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: #ffffff !important; /* Warna teks putih agar kontras */
+}
+
+/* Mengubah warna saat di-hover menjadi biru */
+.btn-warning:hover {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+    color: #ffffff !important;
+}
